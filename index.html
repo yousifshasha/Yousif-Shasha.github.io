@@ -31,25 +31,23 @@
   </header>
 
   <main>
-    <section id="home" class="hero">
+    <section id="home" class="hero hero2">
       <div class="grid-bg"></div>
       <div class="hero-copy">
-        <p class="eyebrow">STRUCTURAL ENGINEERING</p>
+        <p class="eyebrow">CIVIL ENGINEERING · STRUCTURAL STREAM · TMU</p>
         <h1>Yousif<br><span>Shasha</span></h1>
-        <p class="hero-sub">Civil Engineering Student<br>Interested in Structural Design, Analysis & Construction.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore Projects</a>
+        <p class="hero-sub">Third-year civil engineering student focused on structural design and analysis, looking for a co-op position.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore Projects</a><a class="button ghost" href="#contact">Get in touch</a></div>
+        <div class="hero-stats">
+          <div><strong>1st</strong><span>MEA Bridge Building Challenge</span></div>
+          <div><strong>7</strong><span>project write-ups</span></div>
+          <div><strong>S16</strong><span>steel design to CSA</span></div>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="blueprint">
-          <div class="beam beam1"></div><div class="beam beam2"></div>
-          <div class="column c1"></div><div class="column c2"></div><div class="column c3"></div><div class="column c4"></div>
-          <div class="dimension d1">6000</div><div class="dimension d2">4500</div>
-          <div class="node n1"></div><div class="node n2"></div><div class="node n3"></div><div class="node n4"></div>
-        </div>
-        <div class="card-label"><span>01</span> STRUCTURAL THINKING</div>
-      </div>
+      <figure class="hero-card hero-card2">
+        <img src="assets/truss-hero.svg" alt="Steel bridge truss with load arrows at the bottom-chord joints">
+        <figcaption><span>01</span> STRUCTURAL THINKING · 50 M STEEL TRUSS</figcaption>
+      </figure>
     </section>
 
     <section id="about" class="section about">
@@ -57,30 +55,46 @@
       <div class="about-grid">
         <figure class="about-photo"><img src="assets/yousif-portrait.jpg" alt="Portrait of Yousif Shasha"></figure>
         <div><p class="lead">I’m a Civil Engineering student at Toronto Metropolitan University with a growing focus on structural engineering.</p></div>
-        <div><p>I’m passionate about structural engineering and sustainable infrastructure, with a strong work ethic and commitment to growth. I’m seeking a co-op opportunity to apply my technical skills, gain industry experience, and contribute to meaningful projects.
+        <div><p>I’m passionate about structural engineering and sustainable infrastructure, with a strong work ethic and commitment to growth. I’m seeking a co-op opportunity to apply my technical skills, gain industry experience, and contribute to meaningful projects.</p>
         <p class="muted">Toronto, Ontario · TMU · Civil Engineering</p></div>
       </div>
     </section>
 
     <section id="projects" class="section projects">
       <div class="section-head"><span>02</span><h2>Featured Projects</h2></div>
-      <p class="section-intro">A collection of academic and personal projects demonstrating my technical skills, engineering knowledge, and hands-on experience. </p>
+      <p class="section-intro">Academic coursework and design work that show my technical skills, engineering knowledge, and hands-on experience. Each project links to its full calculations, results, and reflections.</p>
+      <div class="project-group-head"><h3>Design Projects</h3><p>Analysis and design work that connects site data, modelling, and hand verification.</p></div>
+      <div class="project-grid project-grid-design">
+        <article class="project">
+          <div class="project-visual pile-thumb"><span>01</span><img src="assets/pile-foundation-thumbnail.svg" alt="Cross-section of a precast concrete pile in layered fill and clay with a vertical load arrow and water table"></div>
+          <div class="project-body"><p class="tag">CVL 600 · FALL 2026</p><h3>Pile Foundation Analysis</h3><p>RSPile model of an 8 m precast pile from a borehole log: load–settlement response, ultimate capacity, load at 25 mm, and a hand-calculation check.</p><a href="pile.html" class="project-link">Project Details</a></div>
+        </article>
+        <article class="project">
+          <div class="project-visual con-thumb"><span>02</span><img src="assets/truss-thumbnail.svg" alt="Steel bridge truss with load arrows at the bottom-chord joints"></div>
+          <div class="project-body"><p class="tag">STRUCTURAL ANALYSIS + STEEL DESIGN · CSA S16</p><h3>Steel Truss Analysis and Design</h3><p>Influence lines, factored member forces, and CSA S16 section selection for a 50 m steel bridge truss under dead, live, and moving point loads.</p><a href="truss.html" class="project-link">Project Details</a></div>
+        </article>
+      </div>
+      <div class="project-group-head project-group-spaced"><h3>Course Laboratory Series</h3><p>Structural, geotechnical, hydraulic, and surveying laboratories from my Civil Engineering coursework.</p></div>
       <div class="project-grid">
         <article class="project featured">
           <div class="project-visual structural structural-thumb"><span>01</span><img src="assets/structural-frame-blueprint.png" alt="Steel building frame transitioning from blueprint linework into a three-dimensional structural model"></div>
-          <div class="project-body"><p class="tag">STRUCTURAL MECHANICS · FALL 2025 + WINTER 2026</p><h3>Structural Mechanics</h3><p>Six experiments investigating stress concentration, compression, truss forces, beam deflection, flexural stress, and torsion through AutoCAD drawings, hand calculations, Excel analysis, and physical testing.</p><a href="structural.html" class="project-link">Project Details</a></div>
+          <div class="project-body"><p class="tag">CVL 320 + CVL 420 · FALL 2025 + WINTER 2026</p><h3>Structural Mechanics</h3><p>Six experiments investigating stress concentration, compression, truss forces, beam deflection, flexural stress, and torsion through AutoCAD drawings, hand calculations, Excel analysis, and physical testing.</p><a href="structural.html" class="project-link">Project Details</a></div>
         </article>
         <article class="project">
           <div class="project-visual geotech geotech-thumb"><span>02</span><img src="assets/geotechnical-subsoil-illustration.png" alt="Geotechnical illustration of a drill rig, foundation, borehole, and soil layers"></div>
-          <div class="project-body"><p class="tag">GEOTECHNICAL ENGINEERING · WINTER 2026</p><h3>Geotechnical Engineering</h3><p>Soil classification, subsurface investigation, bearing capacity, settlement, and foundation-design considerations.</p><a href="geotech.html" class="project-link">Project Details</a></div>
+          <div class="project-body"><p class="tag">CVL 434 · WINTER 2026</p><h3>Geotechnical Engineering</h3><p>Soil classification, subsurface investigation, bearing capacity, settlement, and foundation-design considerations.</p><a href="geotech.html" class="project-link">Project Details</a></div>
         </article>
         <article class="project">
           <div class="project-visual hydraulics hydraulics-thumb"><span>03</span><img src="assets/hydraulic-flow-illustration.png" alt="Minimal illustration of water flowing through a dam and pipe"></div>
-          <div class="project-body"><p class="tag">HYDRAULIC ENGINEERING · WINTER 2026</p><h3>Hydraulic Engineering</h3><p>Seven connected laboratories in physical flow testing, EPANET pipe networks, open-channel hydraulics, and HEC-RAS flood modelling.</p><a href="hydraulics.html" class="project-link">Project Details</a></div>
+          <div class="project-body"><p class="tag">CVL 502 · WINTER 2026</p><h3>Hydraulic Engineering</h3><p>Seven connected laboratories in physical flow testing, EPANET pipe networks, open-channel hydraulics, and HEC-RAS flood modelling.</p><a href="hydraulics.html" class="project-link">Project Details</a></div>
         </article>
         <article class="project">
           <div class="project-visual survey-map"><span>04</span><img src="assets/survey-map-v2.png" alt="Survey map showing a total station and points A1, A2, and A5"></div>
-          <div class="project-body"><p class="tag">SURVEYING · FALL 2025</p><h3>Surveying & Geospatial Field Methods</h3><p>Leveling, total-station measurements, trigonometric elevation work, error analysis, and closed-traverse adjustment.</p><a href="surveying.html" class="project-link">Project Details</a></div>
+          <div class="project-body"><p class="tag">CVL 323 · FALL 2025</p><h3>Surveying & Geospatial Field Methods</h3><p>Leveling, total-station measurements, trigonometric elevation work, error analysis, and closed-traverse adjustment.</p><a href="surveying.html" class="project-link">Project Details</a></div>
+        </article>
+        <article class="project">
+          <div class="project-visual con-thumb"><span>05</span><img src="assets/concrete-thumbnail.svg" alt="Gradation curve beside a concrete cylinder under compression"></div>
+          <div class="project-body"><p class="tag">CVL 533 · FALL 2026</p><h3>Concrete Materials Testing</h3><p>Three labs from aggregates to cement to fresh and hardened concrete: gradation, abrasion, setting time, mortar strength, slump, air, flexure, rebound, pulse velocity, and surface resistivity checked against CSA and ASTM limits.</p><a href="concrete.html" class="project-link">Project Details</a></div>
         </article>
       </div>
     </section>
@@ -106,15 +120,35 @@
         </div>
         <figure class="activity-team"><img src="assets/timberfever-review.jpg" alt="Yousif reviewing the timber structure with a TimberFever mentor"><figcaption>STRUCTURAL REVIEW / ASSEMBLY</figcaption></figure>
       </article>
+      <article class="activity-feature activity-compact">
+        <a class="activity-photo" href="mea.html" aria-label="View the MEA Bridge Building Challenge 2026">
+          <img src="assets/mea-photo-table.jpg" alt="The finished balsa Pitched Double Howe bridge on a display table">
+          <span class="activity-year">2026</span>
+        </a>
+        <div class="activity-copy">
+          <p class="tag">STRUCTURAL DESIGN COMPETITION · SAP2000</p>
+          <h3>MEA Bridge Building Challenge</h3>
+          <p class="activity-lead">First place for a balsa Pitched Double Howe truss, judged on load-to-weight ratio.</p>
+          <p>Our team of seven compared truss types in SAP2000, sized members from the analysis, and built the bridge from 18 balsa sticks. It carried 45 kg at only 62 g. I analysed the K truss option and helped build it.</p>
+          <dl class="activity-stats">
+            <div><dt>1st</dt><dd>place</dd></div>
+            <div><dt>45 kg</dt><dd>failure load</dd></div>
+            <div><dt>62 g</dt><dd>bridge weight</dd></div>
+          </dl>
+          <a href="mea.html" class="activity-link">View the bridge design <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </section>
 
     <section id="skills" class="section skills">
       <div class="section-head"><span>04</span><h2>Technical Skills</h2></div>
-      <div class="skill-grid">
-        <div><p class="tag">ENGINEERING</p><h3>Structural Analysis<br>Strength of Materials<br>Surveying<br>Hydraulics<br>Engineering Materials Testing<br>Data Analysis<br>Uncertainty &amp; Error Analysis<br>Technical Reporting</h3></div>
-        <div><p class="tag">SOFTWARE</p><h3>AutoCAD<br>Revit<br>ETABS (Basic)<br>Microsoft Excel<br>MATLAB<br>HEC-RAS<br>EPANET<br>LaTeX<br>Python</h3></div>
-        <div><p class="tag">FIELD</p><h3>Total Station<br>Automatic Level<br>GPS Surveying Equipment<br>Construction Measurements</h3></div>
-        <div><p class="tag">SOFT SKILLS</p><h3>Problem Solving<br>Communication<br>Teamwork<br>Time Management<br>Adaptability<br>Leadership</h3></div>
+      <div class="skill-groups">
+        <article class="skill-group"><div class="sg-head"><span>01</span><p class="tag">STRUCTURAL</p></div><h3>Analysis &amp; design</h3><ul><li>Influence lines</li><li>Truss analysis</li><li>Steel member design (CSA S16)</li><li>Strength of materials</li><li>Foundation / pile analysis</li><li>Structural mechanics testing</li></ul></article>
+        <article class="skill-group"><div class="sg-head"><span>02</span><p class="tag">SOFTWARE</p></div><h3>Modelling &amp; computing</h3><ul><li>SAP2000</li><li>RSPile</li><li>AutoCAD</li><li>Revit</li><li>HEC-RAS</li><li>EPANET</li><li>Microsoft Excel</li><li>MATLAB</li><li>Python</li><li>LaTeX</li></ul></article>
+        <article class="skill-group "><div class="sg-head"><span>03</span><p class="tag">MATERIALS &amp; LAB</p></div><h3>Testing</h3><ul><li>Concrete and aggregate testing</li><li>Cement testing</li><li>Non-destructive concrete tests</li><li>Soil and geotechnical tests</li><li>Hydraulic flow experiments</li></ul></article>
+        <article class="skill-group "><div class="sg-head"><span>04</span><p class="tag">FIELD</p></div><h3>Surveying &amp; site work</h3><ul><li>Total station</li><li>Automatic level</li><li>GPS surveying equipment</li><li>Construction measurements</li><li>Traverse adjustment</li></ul></article>
+        <article class="skill-group "><div class="sg-head"><span>05</span><p class="tag">PRACTICE</p></div><h3>Technical communication</h3><ul><li>Technical reporting</li><li>Data analysis</li><li>Uncertainty &amp; error analysis</li><li>Hand-calculation checks</li></ul></article>
+        <article class="skill-group "><div class="sg-head"><span>06</span><p class="tag">WORKING STYLE</p></div><h3>How I work</h3><ul><li>Problem solving</li><li>Teamwork</li><li>Leadership</li><li>Communication</li><li>Time management</li><li>Adaptability</li></ul></article>
       </div>
     </section>
 

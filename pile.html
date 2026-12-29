@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z4H8BRJPT6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-Z4H8BRJPT6');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pile Foundation Analysis | Yousif Shasha</title>
+  <meta name="description" content="A CVL 600 foundation engineering project by Yousif Shasha: an RSPile model of an 8 m precast concrete pile built from a borehole log, with load-settlement response, ultimate capacity, and a hand-calculation check.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2311120f'/%3E%3Cpath d='M14 46L30 18h8L22 46zm21 0 9-16 9 16h-8l-5-9-5 9z' fill='%232457ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pile.css">
+</head>
+<body class="pile-page">
+  <header class="nav">
+    <a class="logo" href="index.html#home">YS<span>.</span></a>
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#leadership">Leadership</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#results">Explore results</a>
+  </header>
+
+  <main>
+    <section class="pile-hero">
+      <div class="pile-grid-bg"></div>
+      <div class="hero-inner">
+        <a class="back" href="index.html#projects">← Portfolio</a>
+        <p class="eyebrow">CVL 600 · FOUNDATION ENGINEERING · FALL 2026</p>
+        <h1>Pile Foundation<br><span>Analysis</span></h1>
+        <p class="hero-summary">A numerical and analytical assessment of an 8 m precast concrete pile in layered fill and clay, modelled in RSPile from a borehole log and checked by hand.</p>
+        <div class="hero-facts">
+          <div><strong>408.8</strong><span>kN ultimate load</span></div>
+          <div><strong>388.5</strong><span>kN at 25 mm</span></div>
+          <div><strong>81%</strong><span>shaft share (hand calc)</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/pile-load-settlement.png" alt="Load–settlement curve of the pile with the 25 mm load of 388.54 kN and the final plateau of 408.81 kN marked">
+        <figcaption>LOAD–SETTLEMENT RESPONSE · RSPILE PUSHOVER TO 100 MM</figcaption>
+      </figure>
+    </section>
+
+    <section class="pile-overview">
+      <p class="eyebrow">PROJECT OVERVIEW</p>
+      <p class="overview-copy">The task was not just to get a number out of software. It was to interpret the borehole, build a soil model, find the capacity and the load at 25 mm settlement, and then test whether the answer is reasonable.</p>
+      <div class="part-nav">
+        <a href="#part-1"><b>01</b> Site characterization</a>
+        <a href="#part-2"><b>02</b> Numerical model</a>
+        <a href="#results"><b>03</b> Results</a>
+        <a href="#part-4"><b>04</b> Hand check</a>
+        <a href="#part-5"><b>05</b> Limitations</a>
+      </div>
+    </section>
+
+    <section id="part-1" class="pile-part">
+      <div class="part-heading">
+        <span>PART 01</span>
+        <h2>Reading the<br>borehole</h2>
+        <p>Borehole 02-402 shows thin topsoil and clay fill over compact sand and gravel, then firm-to-stiff silty clay to about 23 m. Only the first four units touch the 8 m pile.</p>
+      </div>
+      <div class="two-col">
+        <figure class="figure-card">
+          <img src="assets/pile-soil-profile.png" alt="Interpreted soil profile with the pile, layer depths, and the water table at 9.7 m">
+          <figcaption>Interpreted profile and assigned pile (upper 12 m shown).</figcaption>
+        </figure>
+        <div class="stack">
+          <div class="fact-row"><b>9.7 m</b><span>Groundwater depth. The pile toe sits 1.7 m above it, so no positive pore pressure is assumed along the shaft.</span></div>
+          <div class="fact-row"><b>N = 14.5</b><span>Average of two SPT counts (17 and 12) in the compact sand and gravel fill, supporting a medium-density sand case.</span></div>
+          <div class="fact-row"><b>50 kPa</b><span>Representative undrained strength chosen for the natural clay, with an assumed sensitivity of 5. These are adopted estimates, not measurements at the toe.</span></div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Axial soil inputs used in the RSPile model</caption>
+          <thead><tr><th>Parameter</th><th>Topsoil</th><th>Clay fill</th><th>Sand / gravel</th><th>Natural clay</th></tr></thead>
+          <tbody>
+            <tr><th>Model</th><td>API Clay</td><td>API Clay</td><td>API Sand</td><td>API Clay</td></tr>
+            <tr><th>Unit weight (kN/m³)</th><td>17</td><td>18</td><td>20</td><td>18.5</td></tr>
+            <tr><th>Undrained strength (kPa)</th><td>15</td><td>25</td><td>n/a</td><td>50</td></tr>
+            <tr><th>Interface friction angle (°)</th><td>n/a</td><td>n/a</td><td>25</td><td>n/a</td></tr>
+            <tr><th>Lateral stress coefficient K</th><td>n/a</td><td>n/a</td><td>1.0</td><td>n/a</td></tr>
+            <tr><th>Bearing factor Nq</th><td>n/a</td><td>n/a</td><td>20</td><td>n/a</td></tr>
+            <tr><th>Shaft resistance cap (kPa)</th><td>0</td><td>25</td><td>81.3</td><td>50</td></tr>
+            <tr><th>Toe resistance cap (kPa)</th><td>135</td><td>225</td><td>4,800</td><td>450</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="part-2" class="pile-part dark">
+      <div class="part-heading">
+        <span>PART 02</span>
+        <h2>Building the<br>RSPile model</h2>
+        <p>RSPile represents the pile as a discretized elastic member with nonlinear shaft (t–z) and toe (Q–z) curves. It is a load-transfer model, not a continuum finite element mesh.</p>
+      </div>
+      <div class="spec-grid">
+        <div><span>PILE</span><b>8 m × 0.5 m</b><p>Precast concrete, elastic, E = 30 GPa, head at ground level. Slenderness L/D = 16.</p></div>
+        <div><span>SOIL MODELS</span><b>API Clay + API Sand</b><p>Four layers: topsoil, clay fill, sand and gravel fill, natural clay.</p></div>
+        <div><span>LOADING</span><b>Pushover to 100 mm</b><p>Displacement-controlled axial analysis in 100 steps of 1 mm, recording the head reaction at each step.</p></div>
+        <div><span>SETTINGS</span><b>Automatic discretization</b><p>Tolerance 0.0001, up to 100 iterations, Georgiadis layering-effect option on.</p></div>
+      </div>
+      <div class="two-col shots">
+        <figure class="figure-card light"><img src="assets/pile-analysis-settings.png" alt="RSPile project settings for axially loaded pile analysis and advanced solver options"><figcaption>Analysis type and advanced settings.</figcaption></figure>
+        <figure class="figure-card light"><img src="assets/pile-pushover-model.png" alt="RSPile pushover settings and the 3D model with the piezometric line"><figcaption>Pushover setup and 3D model with piezometric line.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="results" class="pile-part">
+      <div class="part-heading">
+        <span>PART 03</span>
+        <h2>Capacity and<br>settlement</h2>
+        <p>The pile mobilizes most of its resistance within the first few millimetres, then flattens. The 25 mm limit is reached before the final plateau.</p>
+      </div>
+      <div class="result-cards">
+        <div><span>Qult</span><b>408.81 kN</b><p>Final stable maximum head load, first reached to two decimals at 92 mm.</p></div>
+        <div><span>Q25 mm</span><b>388.54 kN</b><p>95.04% of Qult at a settlement of 5% of the pile diameter.</p></div>
+        <div><span>Q at 50 mm</span><b>407.26 kN</b><p>A supplementary 10%-of-diameter check, 0.38% below the final maximum.</p></div>
+      </div>
+      <div class="two-col">
+        <figure class="figure-card">
+          <img src="assets/pile-plateau-zoom.png" alt="Zoomed load–settlement curve showing a plateau at 407.525 kN followed by a small rise to 408.810 kN">
+          <figcaption>Zoom on the two plateaus: 407.525 kN, then 408.810 kN.</figcaption>
+        </figure>
+        <div class="stack">
+          <h3>Choosing the criterion</h3>
+          <p>The curve sits near 407.5 kN from about 52 to 91 mm, then rises by 0.32%. I adopted the final stable maximum as the ultimate capacity, not the first flattening and not the arbitrary last step.</p>
+          <h3>A small dip to explain</h3>
+          <p>Load peaks at 373.4 kN at 7 mm and falls 1.20% to 368.9 kN at 10 mm. This is consistent with clay shaft softening, but without a shaft-resistance history I could not confirm it.</p>
+        </div>
+      </div>
+      <div class="two-col load-transfer">
+        <figure class="figure-card"><img src="assets/pile-axial-force-depth.png" alt="Beam axial force versus depth for the first load increment"><figcaption>Axial force versus depth, first increment.</figcaption></figure>
+        <figure class="figure-card"><img src="assets/pile-displacement-depth.png" alt="Axial displacement versus depth for the first load increment"><figcaption>Axial displacement versus depth, first increment.</figcaption></figure>
+      </div>
+      <p class="note">At the first increment, axial force falls from about 134.5 kN at the head to about 20 kN at the toe, so roughly 85% of the head load has already moved into the soil along the shaft. Elastic shortening is only about 0.12 mm. These plots describe the early response, not the ultimate split between shaft and toe.</p>
+    </section>
+
+    <section id="part-4" class="pile-part tint">
+      <div class="part-heading">
+        <span>PART 04</span>
+        <h2>Checking it<br>by hand</h2>
+        <p>A separate static estimate tests whether the software result has a sensible magnitude: the α-method for clay and effective-stress interface friction for sand, with Qsoil = Qs + Qb.</p>
+      </div>
+      <div class="two-col">
+        <div class="table-wrap flush">
+          <table>
+            <caption>Simplified ultimate soil resistance (unfactored)</caption>
+            <thead><tr><th>Component</th><th>Unit resistance</th><th>Resistance (kN)</th></tr></thead>
+            <tbody>
+              <tr><th>Topsoil shaft</th><td>0 kPa (cap)</td><td>0.00</td></tr>
+              <tr><th>Silty clay fill shaft (α = 1.0)</th><td>25 kPa</td><td>23.56</td></tr>
+              <tr><th>Sand / gravel shaft (K = 1.0, δ = 25°)</th><td>29.94 kPa avg.</td><td>235.12</td></tr>
+              <tr><th>Natural clay shaft (α = 0.7)</th><td>35 kPa</td><td>120.95</td></tr>
+              <tr class="sum"><th>Total shaft</th><td></td><td>379.64</td></tr>
+              <tr><th>Toe (Nc = 9)</th><td>450 kPa</td><td>88.36</td></tr>
+              <tr class="sum"><th>Total gross resistance</th><td></td><td>467.99</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="figure-card">
+          <img src="assets/pile-effective-stress.png" alt="Calculated effective vertical stress along the pile depth">
+          <figcaption>Effective vertical stress along the pile, with the water table below the toe.</figcaption>
+        </figure>
+      </div>
+      <div class="compare">
+        <div><b>12.65%</b><span>The RSPile head load is this far below the gross hand estimate.</span></div>
+        <div><b>4.99%</b><span>The gap if pile self-weight (37.7 kN) were included in the software reaction. The exported records do not say which convention applies.</span></div>
+        <div><b>81%</b><span>Share of the hand-calculated resistance carried by shaft friction, so the pile is friction-dominated.</span></div>
+      </div>
+    </section>
+
+    <section id="part-5" class="pile-part reflection">
+      <div class="part-heading">
+        <span>PART 05</span>
+        <h2>Limits and<br>next steps</h2>
+        <p>The results suit an academic comparison. They are preliminary predictions, not factored design resistances.</p>
+      </div>
+      <ul class="limits">
+        <li><b>Soil values are estimates.</b> Unit weights, fill strengths, and the single 50 kPa clay strength were assumed, and interface parameters follow guideline values.</li>
+        <li><b>Real-world effects are left out.</b> Installation disturbance, pile setup, downdrag, group effects, and long-term clay consolidation are not modelled.</li>
+        <li><b>The pile is elastic.</b> Cracking and structural failure were not checked, and no reinforcement was specified.</li>
+        <li><b>No convergence study.</b> The late 0.32% rise should be re-tested with smaller displacement steps and different discretization.</li>
+        <li><b>No field validation.</b> An instrumented pile load test would be needed to confirm the shaft and toe split.</li>
+      </ul>
+      <div class="software-row"><span>RSPile</span><span>Excel</span><span>Hand calculations</span><span>Borehole interpretation</span></div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Yousif Shasha</span><span>CVL 600 · Foundation Engineering · Fall 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

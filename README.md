@@ -1,17 +1,20 @@
 # Yousif Shasha — Engineering Portfolio
 
-This is a simple editable portfolio website built with HTML, CSS, and JavaScript.
+A static portfolio built with plain HTML, CSS, and JavaScript, published with GitHub Pages.
 
-## How to use it
-1. Open `index.html` in a browser to preview the site.
-2. Edit the text in `index.html`.
-3. Edit colors, fonts, spacing, and layout in `style.css`.
-4. Edit animations/interactions in `script.js`.
-5. Put project images inside the `images` folder.
-6. Add your resume as `resume.pdf` in the main folder.
+## Structure
+- `index.html` — home page: About, Projects (grouped), Leadership & Activities, Skills, Contact
+- One page per project, each with its own stylesheet:
+  - `structural.html` — Structural Mechanics (CVL 320 + CVL 420)
+  - `geotech.html` — Geotechnical Properties of Soils (CVL 434)
+  - `hydraulics.html` — Hydraulic Engineering (CVL 502)
+  - `surveying.html` — Surveying & Geospatial Field Methods (CVL 323)
+  - `timberfever.html` — TimberFever 2026 (design-build competition)
+- `style.css` — shared styles; `script.js` — scroll and reveal effects
+- `assets/` — all images used by the site
 
-## Publishing
-You can publish this for free with GitHub Pages, or upload it to another web host.
-
-## Important
-The project descriptions are placeholders based on the portfolio direction we discussed. Replace them with your real project details, measurements, results, photos, and calculations. Describe independent work as independent/personal projects and course work as academic projects.
+## Adding a project
+1. Copy the closest existing project page and its CSS file, and rename them.
+2. Add a card to the right group on `index.html` (Course Laboratory Series, or Leadership & Activities for competitions).
+3. Use the same header links and footer format: course code · project name · term.
+4. Put images in `assets/`.

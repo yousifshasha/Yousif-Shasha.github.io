@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z4H8BRJPT6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Z4H8BRJPT6');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MEA Bridge Building Challenge 2026 — first-place balsa truss designed with SAP2000 by Yousif Shasha and team.">
+  <title>MEA Bridge Building Challenge 2026 | Yousif Shasha</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2311120f'/%3E%3Cpath d='M14 46L30 18h8L22 46zm21 0 9-16 9 16h-8l-5-9-5 9z' fill='%232457ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mea.css">
+</head>
+<body class="mea-page">
+  <header class="nav">
+    <a class="logo" href="index.html#home">YS<span>.</span></a>
+    <nav><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#leadership">Leadership</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav>
+    <a class="nav-cta" href="#design">View Design</a>
+  </header>
+
+  <main>
+    <section class="mea-hero">
+      <div class="mea-grid-bg"></div>
+      <div class="mea-hero-copy">
+        <a class="back" href="index.html#leadership">← Leadership &amp; Activities</a>
+        <p class="eyebrow">MEA BRIDGE BUILDING CHALLENGE · NOVEMBER 2026</p>
+        <h1>First place.<br><span>18 balsa sticks.</span></h1>
+        <p class="mea-summary">Our seven-person TMU team designed a scaled-down Pitched Double Howe truss in SAP2000, sized every member from the analysis, and won the Municipal Engineers Association competition on load-to-weight ratio. It failed at 45 kg while weighing only 62 g.</p>
+        <div class="mea-facts">
+          <div><strong>1st</strong><span>place</span></div>
+          <div><strong>45</strong><span>kg failure load</span></div>
+          <div><strong>62</strong><span>g bridge weight</span></div>
+          <div><strong>07</strong><span>students</span></div>
+        </div>
+      </div>
+      <figure class="mea-hero-figure"><img src="assets/mea-photo-hero.jpg" alt="Yousif holding the finished balsa Pitched Double Howe truss bridge"><figcaption>THE WINNING PITCHED DOUBLE HOWE BRIDGE</figcaption></figure>
+    </section>
+
+    <section class="mea-brief">
+      <p class="eyebrow">THE CHALLENGE</p>
+      <div>
+        <p class="lead">Build the lightest bridge that carries the most load. Every team receives the same kit, so the score comes down to how efficiently the structure uses it.</p>
+        <p>The 2026 Bridge Building Challenge ran during the Municipal Engineers Association annual conference in Vaughan. Bridges were weighed, then loaded at midspan through a 100 × 50 mm plate in increments until failure. The winner is the highest load-to-weight ratio.</p>
+      </div>
+    </section>
+
+    <section class="mea-rules">
+      <article><b>400 mm</b><span>clear span, simply supported</span></article>
+      <article><b>200 mm</b><span>maximum height</span></article>
+      <article><b>50 mm</b><span>minimum width for the load plate</span></article>
+      <article><b>18</b><span>balsa sticks, ¼ × ¼ × 12 in., plus school glue</span></article>
+      <article><b>Joints only</b><span>glue allowed on contact surfaces</span></article>
+      <article><b>Load ÷ weight</b><span>the scoring metric</span></article>
+    </section>
+
+    <section id="design" class="mea-process">
+      <header><p class="eyebrow">DESIGN PROCESS</p><h2>Compare, analyse,<br>then size.</h2></header>
+      <div class="mea-steps">
+        <article><b>01</b><h3>Compare truss types</h3><p>Each team member modelled a different configuration in SAP2000: Howe, Pratt, Warren, Double Howe, Baltimore, Pitched Howe and Pitched Double Howe. My assigned option was the K truss.</p></article>
+        <article><b>02</b><h3>Convert the load</h3><p>The 100 × 50 mm loading plate was converted to a uniform load over the deck beams so the model matched how the test applies force.</p></article>
+        <article><b>03</b><h3>Model balsa properly</h3><p>Balsa was defined as an orthotropic material in SAP2000, with strengths from published property data used as the check limits.</p></article>
+        <article><b>04</b><h3>Size by stress</h3><p>Axial force and stress diagrams showed where each member was working hardest. Over-stressed members were laminated thicker and lightly stressed ones trimmed.</p></article>
+        <article><b>05</b><h3>Budget the sticks</h3><p>Every member length was totalled against the 216 in. of balsa in the kit. The final iteration used about 212.8 in. so nothing was wasted.</p></article>
+        <article><b>06</b><h3>Build and reinforce</h3><p>We built the bridge from the supplied materials, adding material only where the analysis showed the highest stress.</p></article>
+      </div>
+    </section>
+
+    <section class="mea-analysis">
+      <header><p class="eyebrow">SAP2000 ANALYSIS</p><h2>Let the diagrams<br>decide where wood goes.</h2><p>Balsa is light, weak in compression and unforgiving at joints, so every gram has to earn its place. These are working screenshots from the model.</p></header>
+      <div class="mea-figs">
+        <figure><img src="assets/mea-sap-elevation.png" alt="SAP2000 elevation of the pitched truss with axial force diagram"><figcaption>MODEL / PITCHED TRUSS WITH MEMBER FORCES</figcaption></figure>
+        <figure><img src="assets/mea-axial-diagram.png" alt="SAP2000 axial force diagram along the bottom chord with the Frame Object dialog"><figcaption>RESULT / AXIAL FORCE ALONG THE BOTTOM CHORD</figcaption></figure>
+        <figure><img src="assets/mea-sap-sections.png" alt="SAP2000 extruded view showing the assigned member sections"><figcaption>SECTIONS / LAMINATED MEMBER SIZES</figcaption></figure>
+        <figure><img src="assets/mea-stress-diagram.png" alt="SAP2000 stress diagrams for a chord member"><figcaption>CHECK / STRESS DIAGRAMS FOR A CHORD MEMBER</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="mea-iterate">
+      <header><p class="eyebrow">ITERATION</p><h2>Utilization checks drove<br>each redesign.</h2><p>Each member&rsquo;s maximum and minimum stress was compared with balsa&rsquo;s tensile strength (7.09 MPa) and compressive strength (4.9 MPa). Early sections flagged over limit were thickened in the next round.</p></header>
+      <div class="table-wrap">
+        <table>
+          <caption>Early-iteration check &middot; sample members</caption>
+          <thead><tr><th>Section</th><th>Max S11 (MPa)</th><th>Min S11 (MPa)</th><th>Tension use</th><th>Compression use</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><th>¼ × ¾ in.</th><td>10.20</td><td>−2.27</td><td>1.44</td><td>0.46</td><td class="over">Over limit</td></tr>
+            <tr><th>¼ × ½ in.</th><td>8.00</td><td>−5.00</td><td>1.13</td><td>1.02</td><td class="over">Over limit</td></tr>
+            <tr><th>¼ × ½ in.</th><td>11.40</td><td>−4.00</td><td>1.61</td><td>0.82</td><td class="over">Over limit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mea-note">Utilization = stress &divide; strength. A value above 1.0 means the member would fail first, so it was resized and re-run.</p>
+    </section>
+
+    <section class="mea-result">
+      <p class="eyebrow">THE RESULT</p>
+      <div class="mea-result-grid">
+        <article><b>45 kg</b><span>load at failure</span></article>
+        <article><b>62 g</b><span>bridge weight</span></article>
+        <article><b>&asymp; 726</b><span>load-to-weight ratio</span></article>
+      </div>
+      <p>The bridge carried roughly 726 times its own weight before failing, which took first place among the bridges tested.</p>
+    </section>
+
+    <section class="mea-gallery">
+      <header><p class="eyebrow">BUILD &amp; TEST</p><h2>From glue bottle<br>to podium.</h2></header>
+      <div class="mea-photos">
+        <figure><img src="assets/mea-photo-build.jpg" alt="Gluing a balsa member with the SAP2000 model open on a laptop behind" loading="lazy"><figcaption>BUILD / GLUING MEMBERS NEXT TO THE SAP2000 MODEL</figcaption></figure>
+        <figure><img src="assets/mea-photo-teamnight.jpg" alt="Four team members at the build table with balsa pieces" loading="lazy"><figcaption>BUILD NIGHT / CUTTING AND ASSEMBLING</figcaption></figure>
+        <figure><img src="assets/mea-photo-table.jpg" alt="The two truss sides and cross bracing of the finished bridge on a table" loading="lazy"><figcaption>FINISHED BRIDGE / TWO TRUSS SIDES + CROSS BRACING</figcaption></figure>
+        <figure><img src="assets/mea-photo-scale.jpg" alt="The bridge on a kitchen scale during weigh-in" loading="lazy"><figcaption>WEIGH-IN / 62 G</figcaption></figure>
+        <figure><img src="assets/mea-photo-fail.jpg" alt="The bridge after testing, with the top chord and web members broken" loading="lazy"><figcaption>AFTER TESTING / FAILURE AT 45 KG</figcaption></figure>
+        <figure><img src="assets/mea-photo-trio.jpg" alt="Three team members at the MEA conference with the bridge held overhead" loading="lazy"><figcaption>AT THE CONFERENCE / BEFORE TESTING</figcaption></figure>
+        <figure class="wide"><img src="assets/mea-photo-team.jpg" alt="Five members of the team at the conference with the bridge balanced overhead" loading="lazy"><figcaption>THE TEAM AT THE MEA CONFERENCE</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="mea-role">
+      <p class="eyebrow">TEAM &amp; ROLE</p>
+      <h2>Seven students, one bridge.</h2>
+      <p>The team was Erwin Lin, John Balono, Wyncel Talisic, Rosaline Sampoleo, Adam Stevenson, Antoni Pyziak and me. We split the truss options across the team, compared results, and chose the Pitched Double Howe for the final bridge. I analysed the K truss option in SAP2000 as part of that comparison, then helped build the final bridge with the team.</p>
+    </section>
+
+    <section class="mea-takeaway">
+      <p class="eyebrow">WHAT I TOOK AWAY</p>
+      <h2>Analysis only matters if it changes what you build.</h2>
+      <p>The challenge was a small-scale version of real structural design: limited material, a clear performance target and a model that had to be trusted enough to cut wood from. It strengthened my SAP2000 workflow and my habit of checking every member against its limit.</p>
+      <a href="index.html#leadership">Back to portfolio <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Yousif Shasha</span><span>Leadership &amp; Activities · MEA Bridge Building Challenge 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
